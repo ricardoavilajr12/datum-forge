@@ -1,0 +1,10 @@
+id,requirement,implementation,evidence,status
+GEO-01,Reject invalid geometry and check analytic mass,crates/geometry/src/lib.rs,crates/geometry/src/lib.rs,unit-tested
+UI-01,Update symmetric cutouts and reject collisions,apps/desktop/src/main.rs,apps/desktop/src/main.rs,unit-tested
+UI-02,Interact with native workstation window,apps/desktop/src/main.rs,context/state.md,pending
+GPU-01,Compile kernel through NVRTC,src/plate.cu,src/gpu.rs,compile-tested
+GPU-02,Execute on A5000 and compare raster mass,src/gpu.rs,tools/benchmark.py,pending
+AI-01,Use local provider through headless dsh,harness/bridge.py,harness/check.py,fixture-tested
+AI-02,Bound failed proposals,design.py,test_design.py,unit-tested
+AI-03,Test trained model and end-to-end exports,design.py,smoke.sh,pending
+CTX-01,Resolve context paths,AGENTS.md,tools/verify.sh,checked

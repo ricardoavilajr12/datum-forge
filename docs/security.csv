@@ -1,0 +1,13 @@
+id,requirement,implementation,evidence,status
+171-03.01.02,Authorize per user before vendor actions,SECURITY.md,SECURITY.md,pending
+171-03.01.03,Restrict project data flow,harness/bridge.py,harness/check.py,partial
+171-03.05.03,Require MFA for protected access,SECURITY.md,SECURITY.md,pending
+171-03.03.08,Protect audit data,SECURITY.md,SECURITY.md,pending
+171-03.13.11,Validate cryptographic module configuration,SECURITY.md,SECURITY.md,pending
+175A,Review applicable cryptographic policy,SECURITY.md,SECURITY.md,pending
+175B,Record approved mechanisms and keys,SECURITY.md,SECURITY.md,pending
+218-PO.1,Record security criteria,SECURITY.md,CONTRIBUTING.md,partial
+218-PS.3,Inventory dependencies and archive builds,tools/sbom.py,evidence/sbom.cdx.json,partial
+218-PW.4,Audit software dependencies,.github/workflows/test.yml,evidence/npm-audit.json,partial
+218-PW.8,Automate executable testing,tools/verify.sh,test_design.py,partial
+218-RV.1,Establish private disclosure intake,SECURITY.md,SECURITY.md,pending

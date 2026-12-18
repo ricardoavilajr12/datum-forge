@@ -1,0 +1,11 @@
+/target/
+/out/
+__pycache__/
+.venv/
+.env
+/run-*/
+node_modules/
+
+section.pgm
+trace.json
+!examples/demo/trace.json
