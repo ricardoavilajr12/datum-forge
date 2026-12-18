@@ -10,4 +10,4 @@ id,requirement,implementation,evidence,status
 218-PS.3,Inventory dependencies and archive builds,tools/sbom.py,evidence/sbom.cdx.json,partial
 218-PW.4,Audit software dependencies,.github/workflows/test.yml,evidence/npm-audit.json,partial
 218-PW.8,Automate executable testing,tools/verify.sh,test_design.py,partial
-218-RV.1,Establish private disclosure intake,SECURITY.md,SECURITY.md,pending
+218-RV.1,Establish private disclosure intake,SECURITY.md,SECURITY.md,partial

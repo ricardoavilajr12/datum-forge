@@ -1,5 +1,11 @@
 # Datum Forge security baseline
 
+## Report a vulnerability privately
+
+[Open a private GitHub security report](https://github.com/ricardoavilajr12/datum-forge/security/advisories/new). Avoid public issues, screenshots containing credentials and proprietary designs. Provide the commit, affected platform, impact and a minimal synthetic reproducer. If credentials may be exposed, revoke them immediately. Deleting the file alone does not revoke access.
+
+The default branch is a development preview. There are no supported production releases. Maintainers aim to acknowledge reports within three working days, prioritize active exposure immediately and coordinate disclosure with the reporter. See [repository security policy](docs/repository-security.md).
+
 **Design requirements • Unverified • Public or synthetic data only**
 
 The current prototype must not handle controlled unclassified information (CUI). This includes the Runpod test environment. The CLI can save prompts, model responses and design details in trace.json. Keep customer data, credentials, exports and traces out of public issues and commits.
