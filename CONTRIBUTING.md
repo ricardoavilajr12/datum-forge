@@ -12,4 +12,4 @@ Keep dimensions in mm, masses in g and coordinates explicit. Follow rustfmt, den
 
 List changed IDs, rationale, test commands, results and remaining risks. Disclose AI assistance and which checks a human independently reviewed. Do not attach real prompts or secrets. Ask a maintainer to review changes to policy or dependencies. Regenerate the inventory after lock changes with `python3 tools/sbom.py > evidence/sbom.cdx.json`. It covers lockfile components including optional packages, excluding OS libraries and drivers. Refresh Python pins on Linux with `uv pip compile requirements.in --python-version 3.11 -o requirements.txt`.
 
-Version tags matching v* produce a candidate artifact after checks. Signing, review and public promotion remain separate. Follow [release gates](SECURITY.md). Keep vulnerability reports out of public issues until private reporting is enabled.
+Version tags matching v* produce a candidate artifact after checks. Signing, review and public promotion remain separate. Follow [release gates](SECURITY.md). Use the private reporting link in SECURITY.md for security concerns.

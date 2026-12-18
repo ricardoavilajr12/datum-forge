@@ -10,3 +10,4 @@ python3 harness/check.py
 python3 -I .agents/skills/icm-architect/scripts/links.py . --skip target
 python3 tools/trace.py
 python3 tools/sbom.py | cmp - evidence/sbom.cdx.json
+python3 tools/check_policy.py
